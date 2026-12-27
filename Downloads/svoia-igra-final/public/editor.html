@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Редактор вопросов</title>
+  <link rel="stylesheet" href="/common.css" />
+  <style>
+    .top{position:sticky;top:0;background:#050b2ef2;padding:12px 24px;z-index:5;border-bottom:1px solid var(--line);justify-content:flex-start}
+    main{max-width:1000px;margin:0 auto;padding:20px}
+    section,.theme{background:#0c1a5c99;border:1px solid var(--line);border-radius:14px;padding:16px;margin-bottom:18px}
+    .head{display:flex;gap:10px;align-items:center;margin-bottom:12px}
+    .head input{flex:1;font-weight:700;font-size:20px}
+    details{border-top:1px solid #ffffff1a;padding:8px 0}
+    summary{cursor:pointer;display:flex;gap:12px}
+    summary b{color:var(--gold);min-width:52px}
+    summary.empty span{color:#ff9a9a}
+    .grid{display:grid;grid-template-columns:150px 1fr;gap:8px 12px;padding:12px 0;align-items:center}
+    textarea{min-height:64px;resize:vertical;width:100%}
+    button{padding:7px 14px}
+    #problems{color:#ffb4b4;white-space:pre-line}
+  </style>
+</head>
+<body>
+  <div class="row top">
+    <a href="/tv.html" id="back"><button>← К игре</button></a>
+    <select id="packs"></select>
+    <button data-do="new">+ Новый набор</button>
+    <button data-do="copy">Копия</button>
+    <button data-do="delete">Удалить</button>
+    <button data-do="export">Экспорт</button>
+    <button data-do="import">Импорт</button>
+    <button class="gold" data-do="save">Сохранить (⌘S)</button>
+    <span id="status" class="mute"></span>
+    <input type="file" id="importFile" accept=".json" class="hidden">
+    <input type="file" id="mediaFile" class="hidden">
+  </div>
+  <main><div id="problems"></div><div id="editor"></div></main>
+  <script src="/common.js"></script>
+  <script src="/editor.js"></script>
+</body>
+</html>

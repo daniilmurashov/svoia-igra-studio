@@ -1,0 +1,6 @@
+ФОРМАТ СВОЕЙ ИГРЫ (файл game.json)
+3 раунда по 6 тем, в теме 5 вопросов. Цены: 100–500, 200–1000, 300–1500. В финале 7 тем по одному вопросу.
+type: "normal", "cat" (кот в мешке) или "auction". comment — пояснение ответа для разбора. accept — другие верные ответы.
+{"title":"Название",
+"rounds":[{"title":"I раунд","themes":[{"name":"Тема","questions":[{"value":100,"type":"normal","question":"...","answer":"...","accept":[],"comment":"..."}]}]}],
+"final":{"themes":[{"name":"Тема","question":"...","answer":"...","comment":"..."}]}}

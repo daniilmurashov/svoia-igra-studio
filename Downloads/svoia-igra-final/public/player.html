@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/common.css" />
+  <title>Кнопка — Своя Игра</title>
+  <style>
+    body{min-height:100dvh;display:flex;flex-direction:column;text-align:center;padding:max(16px,env(safe-area-inset-top)) 16px 16px;user-select:none;-webkit-user-select:none;touch-action:manipulation}
+    header{display:flex;justify-content:space-between;font-size:20px;font-weight:700}
+    #app{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+    #buzz{width:min(78vw,52vh);aspect-ratio:1;border-radius:50%;border:10px solid #7c86b5;background:#7d1f2b;color:#fff;font-size:36px;font-weight:900;touch-action:none}
+    #buzz.open{border-color:#fff;background:#e0262f;box-shadow:0 0 50px #ffffffb0}
+    #buzz.mine{background:var(--ok);border-color:#fff}
+    #buzz:active{transform:scale(.95)}
+    #buzz.locked{background:#444!important}
+    input,textarea{width:100%;max-width:340px;font-size:22px;text-align:center;user-select:text;-webkit-user-select:text}
+    button{font-size:20px;min-width:220px;padding:14px}
+    .q{font-size:20px;line-height:1.35}
+    .answer{font-size:24px;color:#62e39a;font-weight:800}
+    .big{font-size:24px;font-weight:700}
+  </style>
+</head>
+<body>
+  <header><span id="me"></span><span id="score" class="gold-text"></span></header>
+  <div id="app"></div>
+  <script src="/common.js"></script>
+  <script src="/player.js"></script>
+</body>
+</html>
