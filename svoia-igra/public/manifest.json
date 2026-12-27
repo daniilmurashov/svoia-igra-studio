@@ -1,9 +1,0 @@
-{
-  "name": "Своя Игра: Кнопка",
-  "short_name": "Своя Игра",
-  "start_url": "/player.html",
-  "display": "standalone",
-  "background_color": "#00103a",
-  "theme_color": "#00103a"
-}
-
