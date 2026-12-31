@@ -1,0 +1,920 @@
+{
+  "title": "Моя новая игра",
+  "description": "Заполните все вопросы и объяснения в редакторе.",
+  "language": "ru",
+  "rounds": [
+    {
+      "title": "Первый раунд",
+      "themes": [
+        {
+          "name": "Тема 1",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 100,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 2",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 100,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 3",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 100,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 4",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 100,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 5",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 100,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 6",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 100,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Второй раунд",
+      "themes": [
+        {
+          "name": "Тема 1",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 800,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1000,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 2",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 800,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1000,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 3",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 800,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1000,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 4",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 800,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1000,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 5",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 800,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1000,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 6",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 400,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 800,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1000,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Третий раунд",
+      "themes": [
+        {
+          "name": "Тема 1",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 900,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 2",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 900,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 3",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 900,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 4",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 900,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 5",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 900,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        },
+        {
+          "name": "Тема 6",
+          "questions": [
+            {
+              "kind": "normal",
+              "value": 300,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 600,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 900,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1200,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            },
+            {
+              "kind": "normal",
+              "value": 1500,
+              "prompt": "",
+              "answer": "",
+              "accept": [],
+              "explanation": ""
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "final": {
+    "themes": [
+      {
+        "name": "Тема финала 1",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "name": "Тема финала 2",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "name": "Тема финала 3",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "name": "Тема финала 4",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "name": "Тема финала 5",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "name": "Тема финала 6",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "name": "Тема финала 7",
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      }
+    ]
+  },
+  "tieBreak": {
+    "theme": "",
+    "questions": [
+      {
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      },
+      {
+        "prompt": "",
+        "answer": "",
+        "accept": [],
+        "explanation": ""
+      }
+    ]
+  }
+}

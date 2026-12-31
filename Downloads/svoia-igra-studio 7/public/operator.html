@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Своя игра — Пульт ведущего</title><link rel="stylesheet" href="/css/app.css">
+</head>
+<body class="operator-body">
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand"><div class="brand-mark">С</div><div><div class="brand-name">СВОЯ ИГРА</div><div class="brand-sub">ПУЛЬТ ВЕДУЩЕГО</div></div></div>
+      <div class="top-meta"><span class="live-dot"></span><span id="connection-label">Подключение…</span><span class="top-divider"></span><span id="phase-label">ЛОББИ</span></div>
+      <div class="top-actions"><button class="ghost-btn" id="open-stage">Открыть экран ↗</button><a class="ghost-btn" href="/editor.html">Библиотека вопросов</a></div>
+    </header>
+    <main id="operator-root" class="operator-main"><div class="loading-panel">Загружаем студию…</div></main>
+    <footer class="operator-footer"><span>СВОЯ ИГРА · ДОМАШНЯЯ СТУДИЯ</span><span>Пробел — действие · Y / N — судейство · ⌘Z — отмена</span><span id="pack-title-footer"></span></footer>
+  </div>
+  <div id="toast" class="toast" hidden></div>
+  <script src="/js/common.js"></script><script src="/js/sounds.js"></script><script src="/js/operator.js"></script>
+</body></html>

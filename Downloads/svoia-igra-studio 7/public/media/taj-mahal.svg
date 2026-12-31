@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#e8d9bf"/><stop offset="1" stop-color="#6d9aa1"/></linearGradient><linearGradient id="stone" x2="0" y2="1"><stop stop-color="#fff5df"/><stop offset="1" stop-color="#cbb99b"/></linearGradient></defs>
+<rect width="960" height="600" fill="url(#sky)"/><circle cx="780" cy="115" r="58" fill="#f7e8bd" opacity=".8"/>
+<path d="M0 465 Q170 430 320 470 T640 465 T960 455 V600 H0Z" fill="#63837a"/><rect x="0" y="520" width="960" height="80" fill="#8aa7a0"/>
+<path d="M210 420V300Q210 240 270 215Q330 240 330 300V420Z M630 420V300Q630 240 690 215Q750 240 750 300V420Z" fill="url(#stone)" stroke="#9f8c72" stroke-width="5"/>
+<path d="M295 420V265Q295 190 480 125Q665 190 665 265V420Z" fill="url(#stone)" stroke="#a99579" stroke-width="6"/>
+<path d="M410 420V315Q410 245 480 220Q550 245 550 315V420Z" fill="#6b7b7b" stroke="#a99579" stroke-width="6"/>
+<path d="M350 270Q350 188 480 138Q610 188 610 270" fill="none" stroke="#9e8c71" stroke-width="12"/>
+<path d="M480 125V72 M468 78H492 M472 65H488" stroke="#8c785f" stroke-width="9" stroke-linecap="round"/>
+<path d="M240 212V164 M228 172H252 M660 212V164 M648 172H672" stroke="#8c785f" stroke-width="8" stroke-linecap="round"/>
+<g fill="#a18d70"><rect x="170" y="410" width="620" height="18"/><rect x="155" y="430" width="650" height="15"/><rect x="135" y="445" width="690" height="15"/></g>
+<path d="M460 600V478H500V600" fill="#c0d8d1" opacity=".7"/><path d="M0 490H960" stroke="#e9e4d7" stroke-width="4" opacity=".6"/>
+</svg>

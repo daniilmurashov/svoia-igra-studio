@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#182b48"/><stop offset=".7" stop-color="#4c7890"/><stop offset="1" stop-color="#d1a878"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#376b79"/><stop offset="1" stop-color="#142c41"/></linearGradient></defs>
+<rect width="960" height="600" fill="url(#sky)"/><circle cx="180" cy="160" r="75" fill="#f3d9aa" opacity=".5"/><path d="M0 405H960V600H0Z" fill="url(#water)"/>
+<g fill="#1c3345" stroke="#a9b5b2" stroke-width="3"><path d="M145 405V200H270V405Z"/><path d="M285 405V130H410V405Z"/><path d="M430 405V220H550V405Z"/><path d="M570 405V165H690V405Z"/><path d="M715 405V245H815V405Z"/></g>
+<g fill="#e9d2a3"><path d="M310 153H330V178H310Z M355 153H375V178H355Z M310 197H330V222H310Z M355 197H375V222H355Z M310 241H330V266H310Z M355 241H375V266H355Z"/><path d="M165 230H185V254H165Z M210 230H230V254H210Z M165 280H185V304H165Z M210 280H230V304H210Z"/><path d="M590 195H610V220H590Z M635 195H655V220H635Z M590 240H610V265H590Z M635 240H655V265H635Z"/></g>
+<path d="M270 148Q300 75 345 148 M345 148Q385 72 430 148" fill="none" stroke="#d8c6a0" stroke-width="8"/><path d="M280 130L350 90L420 130" fill="none" stroke="#d8c6a0" stroke-width="8"/>
+<path d="M0 450Q150 425 300 455T600 450T960 445" fill="none" stroke="#b8d7ce" stroke-width="7" opacity=".45"/><path d="M0 500Q180 480 350 510T700 500T960 498" fill="none" stroke="#b8d7ce" stroke-width="4" opacity=".3"/>
+</svg>

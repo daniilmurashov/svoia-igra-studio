@@ -1,0 +1,42 @@
+{
+  "name": "svoia-igra-studio",
+  "version": "6.4.0",
+  "description": "Домашняя телевизионная игра «Своя игра» для трёх участников",
+  "main": "electron/main.cjs",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "web": "node server.cjs",
+    "test": "node --test",
+    "pack:mac": "electron-builder --mac dmg"
+  },
+  "dependencies": {
+    "express": "^5.3.0",
+    "qrcode": "^1.5.4",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.1"
+  },
+  "build": {
+    "appId": "family.svoiaigra.studio",
+    "productName": "Своя игра — Студия",
+    "mac": {
+      "target": [
+        "dmg"
+      ],
+      "category": "public.app-category.games"
+    },
+    "files": [
+      "electron/**/*",
+      "public/**/*",
+      "packs/**/*",
+      "server.cjs",
+      "package.json"
+    ]
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
